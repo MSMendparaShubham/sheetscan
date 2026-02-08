@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Outfit', sans-serif;
+  }
+}
+
+.bg-gradient-mesh {
+  background-color: #f8fafc;
+  background-image:
+    radial-gradient(at 0% 0%, hsla(200, 100%, 95%, 1) 0, transparent 50%),
+    radial-gradient(at 100% 0%, hsla(190, 100%, 95%, 1) 0, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(210, 100%, 95%, 1) 0, transparent 50%),
+    radial-gradient(at 0% 100%, hsla(180, 100%, 95%, 1) 0, transparent 50%);
+}
+
+.glass-card {
+  @apply bg-white/70 backdrop-blur-xl border border-white/40;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+}
+
+.btn-primary {
+  @apply px-4 py-2 bg-gradient-to-tr from-primary-600 to-primary-500 text-white rounded-xl shadow-lg shadow-primary-500/20 hover:shadow-primary-500/40 hover:-translate-y-0.5 transition-all font-semibold active:scale-95 disabled:opacity-50 disabled:pointer-events-none flex items-center justify-center gap-2;
+}
+
+.btn-secondary {
+  @apply px-4 py-2 bg-white text-slate-700 border border-slate-200/60 rounded-xl hover:bg-slate-50 hover:border-slate-300 transition-all font-semibold active:scale-95 disabled:opacity-50 disabled:pointer-events-none flex items-center justify-center gap-2;
+}
+
+.input-field {
+  @apply w-full px-4 py-2.5 bg-white/50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-primary-500/20 focus:border-primary-500 outline-none transition-all placeholder:text-slate-400;
+}
+
+/* html5-qrcode overrides */
+#reader {
+  border: none !important;
+  background: black !important;
+}
+
+#reader__scan_region {
+  background: black !important;
+}
+
+#reader__dashboard {
+  background: #0f172a !important;
+  color: white !important;
+  padding: 1rem !important;
+  border-bottom-left-radius: 1rem !important;
+  border-bottom-right-radius: 1rem !important;
+}
+
+#reader__dashboard button {
+  @apply px-3 py-1.5 bg-white/10 text-white rounded-lg hover:bg-white/20 transition-all text-xs font-medium border border-white/10 !important;
+}
+
+#reader img {
+  display: none !important;
+}
